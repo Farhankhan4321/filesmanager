@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Farhan Files</string>
+    <string name="storage_permission_needed">Farhan Files ko files dekhne ke liye storage permission chahiye</string>
+    <string name="grant_permission">Permission do</string>
+    <string name="empty_folder">Ye folder khali hai</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="new_folder">Nayi Folder</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+</resources>
